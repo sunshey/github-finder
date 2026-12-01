@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 17:49:08",
+  "generated_at": "2026-12-02 01:20:51",
   "request_budget": {
     "used": 5,
     "max": 24,
@@ -12,45 +12,13 @@
     "agent_reach_analysis_limit": 5
   },
   "deduplication": {
-    "seen_projects": 51,
+    "seen_projects": 52,
     "fetched_unique_projects": 36,
-    "excluded_seen_projects": 35,
-    "new_projects_before_limit": 1,
-    "new_projects_published": 1
+    "excluded_seen_projects": 36,
+    "new_projects_before_limit": 0,
+    "new_projects_published": 0
   },
-  "projects": [
-    {
-      "name": "concord-net/FlClash",
-      "url": "https://github.com/concord-net/FlClash",
-      "category": "Developer Tools",
-      "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
-      "language": "Dart",
-      "stars": 66546,
-      "forks": 4435,
-      "open_issues": 230,
-      "created_at": "2023-08-15 15:47:22",
-      "pushed_at": "2026-11-26 15:58:26",
-      "topics": [
-        "clash",
-        "clash-meta",
-        "flutter",
-        "hysteria",
-        "multi-platform",
-        "proxy",
-        "v2ray",
-        "vless",
-        "vpn"
-      ],
-      "score": 166.99,
-      "rating": 5.0,
-      "summary": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
-      "why": [
-        "star 数很高，已经有明显社区关注",
-        "最近一周仍有更新",
-        "主题覆盖 clash, clash-meta, flutter, hysteria, multi-platform"
-      ]
-    }
-  ],
+  "projects": [],
   "total_projects": [
     {
       "name": "morluto/rea",
@@ -58,11 +26,11 @@
       "category": "AI / Agent",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "language": "TypeScript",
-      "stars": 483979,
-      "forks": 117368,
-      "open_issues": 1092,
+      "stars": 485802,
+      "forks": 117711,
+      "open_issues": 1116,
       "created_at": "2026-04-14 08:51:32",
-      "pushed_at": "2026-11-30 17:48:15",
+      "pushed_at": "2026-12-02 01:20:09",
       "topics": [
         "agent-skills",
         "ai",
@@ -85,7 +53,7 @@
         "touhou",
         "typescript"
       ],
-      "score": 2569.43,
+      "score": 2573.49,
       "rating": 5.0,
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "why": [
@@ -100,11 +68,11 @@
       "category": "AI / Agent",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 395450,
-      "forks": 83029,
-      "open_issues": 9498,
+      "stars": 395509,
+      "forks": 83048,
+      "open_issues": 9594,
       "created_at": "2025-11-24 18:16:47",
-      "pushed_at": "2026-11-30 17:48:46",
+      "pushed_at": "2026-12-02 01:20:31",
       "topics": [
         "ai",
         "assistant",
@@ -114,7 +82,7 @@
         "own-your-data",
         "personal"
       ],
-      "score": 1660.79,
+      "score": 1656.61,
       "rating": 5.0,
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "why": [
@@ -129,11 +97,11 @@
       "category": "Frontend",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
-      "stars": 373055,
-      "forks": 45523,
-      "open_issues": 13,
+      "stars": 373148,
+      "forks": 45533,
+      "open_issues": 3,
       "created_at": "2017-03-15 21:45:52",
-      "pushed_at": "2026-11-28 02:47:20",
+      "pushed_at": "2026-12-01 20:48:38",
       "topics": [
         "angular-roadmap",
         "backend-roadmap",
@@ -154,7 +122,7 @@
         "software-architect-roadmap",
         "vue-roadmap"
       ],
-      "score": 516.98,
+      "score": 517.07,
       "rating": 5.0,
       "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "why": [
@@ -203,13 +171,13 @@
       "category": "AI / Agent",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 335931,
-      "forks": 28297,
-      "open_issues": 259,
+      "stars": 336992,
+      "forks": 28400,
+      "open_issues": 260,
       "created_at": "2026-02-03 19:15:53",
-      "pushed_at": "2026-11-30 17:30:22",
+      "pushed_at": "2026-12-01 06:42:24",
       "topics": [],
-      "score": 1569.86,
+      "score": 1569.58,
       "rating": 5.0,
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
       "why": [
@@ -223,9 +191,9 @@
       "category": "AI / Agent",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 330238,
-      "forks": 29428,
-      "open_issues": 377,
+      "stars": 331510,
+      "forks": 29569,
+      "open_issues": 380,
       "created_at": "2025-10-10 03:45:18",
       "pushed_at": "2026-11-28 13:13:56",
       "topics": [
@@ -238,7 +206,7 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "score": 1310.86,
+      "score": 1314.25,
       "rating": 5.0,
       "summary": "An agentic skills framework & software development methodology that works.",
       "why": [
@@ -253,9 +221,9 @@
       "category": "AI / Agent",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 313225,
-      "forks": 45989,
-      "open_issues": 249,
+      "stars": 314324,
+      "forks": 46123,
+      "open_issues": 257,
       "created_at": "2026-01-18 08:51:51",
       "pushed_at": "2026-11-30 12:56:54",
       "topics": [
@@ -268,7 +236,7 @@
         "mcp",
         "productivity"
       ],
-      "score": 1425.38,
+      "score": 1428.04,
       "rating": 5.0,
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "why": [
@@ -283,9 +251,9 @@
       "category": "AI / Agent",
       "description": "Curated list of project-based tutorials",
       "language": "Python",
-      "stars": 290720,
-      "forks": 36887,
-      "open_issues": 214,
+      "stars": 290814,
+      "forks": 36893,
+      "open_issues": 213,
       "created_at": "2017-04-12 13:07:46",
       "pushed_at": "2026-11-30 14:42:34",
       "topics": [
@@ -298,7 +266,7 @@
         "tutorial",
         "webdevelopment"
       ],
-      "score": 407.69,
+      "score": 407.71,
       "rating": 5.0,
       "summary": "Curated list of project-based tutorials",
       "why": [
@@ -313,8 +281,8 @@
       "category": "AI / Agent",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
-      "stars": 289047,
-      "forks": 36157,
+      "stars": 289648,
+      "forks": 36268,
       "open_issues": 0,
       "created_at": "2026-08-13 19:56:32",
       "pushed_at": "2026-11-28 20:36:09",
@@ -324,7 +292,7 @@
         "dsh",
         "dsh-plugin"
       ],
-      "score": 2240.65,
+      "score": 2224.81,
       "rating": 5.0,
       "summary": "DeepSeek Harness: Everything is a Plugin.",
       "why": [
@@ -339,11 +307,11 @@
       "category": "AI / Agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 267121,
-      "forks": 60726,
-      "open_issues": 54660,
+      "stars": 267474,
+      "forks": 60859,
+      "open_issues": 54177,
       "created_at": "2025-07-23 06:22:28",
-      "pushed_at": "2026-11-30 17:48:26",
+      "pushed_at": "2026-12-02 01:19:33",
       "topics": [
         "ai",
         "ai-agent",
@@ -359,7 +327,7 @@
         "nous-research",
         "openai"
       ],
-      "score": 976.0,
+      "score": 976.3,
       "rating": 5.0,
       "summary": "The agent that grows with you",
       "why": [
@@ -374,11 +342,11 @@
       "category": "Frontend",
       "description": "The library for web and native user interfaces.",
       "language": "JavaScript",
-      "stars": 252958,
-      "forks": 51899,
-      "open_issues": 1649,
+      "stars": 253012,
+      "forks": 51900,
+      "open_issues": 1652,
       "created_at": "2013-05-25 00:15:54",
-      "pushed_at": "2026-11-27 01:11:03",
+      "pushed_at": "2026-12-01 23:25:22",
       "topics": [
         "declarative",
         "frontend",
@@ -387,7 +355,7 @@
         "react",
         "ui"
       ],
-      "score": 303.46,
+      "score": 303.61,
       "rating": 5.0,
       "summary": "The library for web and native user interfaces.",
       "why": [
@@ -402,13 +370,13 @@
       "category": "AI / Agent",
       "description": "The open source coding agent.",
       "language": "TypeScript",
-      "stars": 230106,
-      "forks": 31378,
-      "open_issues": 4172,
+      "stars": 230427,
+      "forks": 31444,
+      "open_issues": 4190,
       "created_at": "2025-05-01 04:08:00",
-      "pushed_at": "2026-11-30 17:48:08",
+      "pushed_at": "2026-12-02 01:20:05",
       "topics": [],
-      "score": 781.05,
+      "score": 781.45,
       "rating": 5.0,
       "summary": "The open source coding agent.",
       "why": [
@@ -422,11 +390,11 @@
       "category": "AI / Agent",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "stars": 212530,
-      "forks": 61706,
-      "open_issues": 1306,
+      "stars": 212744,
+      "forks": 61720,
+      "open_issues": 1320,
       "created_at": "2019-06-22 17:24:21",
-      "pushed_at": "2026-11-30 17:47:52",
+      "pushed_at": "2026-12-02 01:18:26",
       "topics": [
         "ai",
         "apis",
@@ -449,7 +417,7 @@
         "workflow",
         "workflow-automation"
       ],
-      "score": 341.63,
+      "score": 341.9,
       "rating": 5.0,
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "why": [
@@ -464,11 +432,11 @@
       "category": "Frontend",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "TypeScript",
-      "stars": 161591,
-      "forks": 11627,
-      "open_issues": 573,
+      "stars": 161888,
+      "forks": 11651,
+      "open_issues": 589,
       "created_at": "2023-11-22 02:24:03",
-      "pushed_at": "2026-11-30 16:40:54",
+      "pushed_at": "2026-12-02 01:04:40",
       "topics": [
         "clash",
         "clash-meta",
@@ -479,7 +447,7 @@
         "tauri-app",
         "windows"
       ],
-      "score": 403.82,
+      "score": 404.37,
       "rating": 5.0,
       "summary": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "why": [
@@ -535,11 +503,11 @@
       "category": "Frontend",
       "description": "A framework for building native applications using React",
       "language": "C++",
-      "stars": 127025,
-      "forks": 25445,
-      "open_issues": 1506,
+      "stars": 127034,
+      "forks": 25443,
+      "open_issues": 1501,
       "created_at": "2015-01-10 02:10:16",
-      "pushed_at": "2026-11-30 13:19:08",
+      "pushed_at": "2026-12-02 00:23:25",
       "topics": [
         "android",
         "app-framework",
@@ -550,7 +518,7 @@
         "react",
         "react-native"
       ],
-      "score": 169.0,
+      "score": 168.99,
       "rating": 5.0,
       "summary": "A framework for building native applications using React",
       "why": [
@@ -595,11 +563,11 @@
       "category": "Developer Tools",
       "description": "Promise based HTTP client for the browser and node.js",
       "language": "JavaScript",
-      "stars": 109431,
-      "forks": 12142,
-      "open_issues": 144,
+      "stars": 109483,
+      "forks": 12155,
+      "open_issues": 147,
       "created_at": "2014-08-19 06:30:27",
-      "pushed_at": "2026-11-30 16:35:49",
+      "pushed_at": "2026-12-01 18:39:25",
       "topics": [
         "hacktoberfest",
         "http-client",
@@ -607,7 +575,7 @@
         "nodejs",
         "promise"
       ],
-      "score": 145.14,
+      "score": 145.19,
       "rating": 5.0,
       "summary": "Promise based HTTP client for the browser and node.js",
       "why": [
@@ -622,11 +590,11 @@
       "category": "Developer Tools",
       "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
       "language": "JavaScript",
-      "stars": 97199,
-      "forks": 16188,
-      "open_issues": 160,
+      "stars": 97213,
+      "forks": 16199,
+      "open_issues": 161,
       "created_at": "2020-11-10 10:44:00",
-      "pushed_at": "2026-11-18 09:50:01",
+      "pushed_at": "2026-12-01 19:56:56",
       "topics": [
         "css",
         "curriculum",
@@ -637,11 +605,12 @@
         "microsoft-for-beginners",
         "tutorials"
       ],
-      "score": 179.19,
+      "score": 179.78,
       "rating": 5.0,
       "summary": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
       "why": [
         "star 数很高，已经有明显社区关注",
+        "最近一周仍有更新",
         "主题覆盖 css, curriculum, education, html, javascript"
       ]
     },
@@ -651,11 +620,11 @@
       "category": "AI / Agent",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
-      "stars": 94933,
-      "forks": 11446,
-      "open_issues": 1363,
+      "stars": 95012,
+      "forks": 11460,
+      "open_issues": 1365,
       "created_at": "2023-12-12 14:13:13",
-      "pushed_at": "2026-11-30 17:38:57",
+      "pushed_at": "2026-12-01 22:40:29",
       "topics": [
         "agent-harness",
         "agent-native-database",
@@ -674,7 +643,7 @@
         "retrieval-harness",
         "search-harness"
       ],
-      "score": 244.95,
+      "score": 245.04,
       "rating": 5.0,
       "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "why": [
@@ -729,11 +698,11 @@
       "category": "AI / Agent",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "language": "TypeScript",
-      "stars": 82681,
-      "forks": 9737,
-      "open_issues": 582,
+      "stars": 82739,
+      "forks": 9748,
+      "open_issues": 590,
       "created_at": "2025-06-03 05:24:20",
-      "pushed_at": "2026-11-30 17:19:22",
+      "pushed_at": "2026-12-02 01:01:10",
       "topics": [
         "agent-memory",
         "agent-orchestration",
@@ -756,7 +725,7 @@
         "typescript",
         "vector-search"
       ],
-      "score": 297.45,
+      "score": 297.39,
       "rating": 5.0,
       "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "why": [
@@ -771,11 +740,11 @@
       "category": "AI / Agent",
       "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
       "language": "Python",
-      "stars": 81340,
-      "forks": 6322,
+      "stars": 81707,
+      "forks": 6353,
       "open_issues": 2,
       "created_at": "2025-12-10 14:54:33",
-      "pushed_at": "2026-11-28 10:53:01",
+      "pushed_at": "2026-12-01 21:07:26",
       "topics": [
         "ai-agent",
         "aippt",
@@ -788,7 +757,7 @@
         "slide",
         "slides"
       ],
-      "score": 359.25,
+      "score": 360.42,
       "rating": 5.0,
       "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
       "why": [
@@ -803,11 +772,11 @@
       "category": "Productivity",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
       "language": "TypeScript",
-      "stars": 80570,
-      "forks": 6017,
-      "open_issues": 651,
+      "stars": 81177,
+      "forks": 6096,
+      "open_issues": 679,
       "created_at": "2022-08-01 02:45:21",
-      "pushed_at": "2026-11-30 17:30:59",
+      "pushed_at": "2026-12-02 01:14:19",
       "topics": [
         "app",
         "crdt",
@@ -828,7 +797,7 @@
         "wiki",
         "workspace"
       ],
-      "score": 176.0,
+      "score": 177.18,
       "rating": 5.0,
       "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
       "why": [
@@ -879,6 +848,48 @@
       ]
     },
     {
+      "name": "redis/redis",
+      "url": "https://github.com/redis/redis",
+      "category": "Infrastructure",
+      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+      "language": "C",
+      "stars": 77867,
+      "forks": 24982,
+      "open_issues": 3159,
+      "created_at": "2009-03-22 06:32:25",
+      "pushed_at": "2026-12-01 22:23:14",
+      "topics": [
+        "cache",
+        "caching",
+        "database",
+        "distributed-systems",
+        "in-memory",
+        "in-memory-database",
+        "json",
+        "key-value",
+        "key-value-store",
+        "message-broker",
+        "message-queue",
+        "no-sql",
+        "nosql",
+        "open-source",
+        "real-time",
+        "realtime",
+        "redis",
+        "time-series",
+        "vector-databases",
+        "vector-search"
+      ],
+      "score": 91.81,
+      "rating": 5.0,
+      "summary": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+      "why": [
+        "star 数很高，已经有明显社区关注",
+        "最近一周仍有更新",
+        "主题覆盖 cache, caching, database, distributed-systems, in-memory"
+      ]
+    },
+    {
       "name": "calesthio/OpenMontage",
       "url": "https://github.com/calesthio/OpenMontage",
       "category": "AI / Agent",
@@ -920,58 +931,16 @@
       ]
     },
     {
-      "name": "redis/redis",
-      "url": "https://github.com/redis/redis",
-      "category": "Infrastructure",
-      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
-      "language": "C",
-      "stars": 77801,
-      "forks": 24978,
-      "open_issues": 3159,
-      "created_at": "2009-03-22 06:32:25",
-      "pushed_at": "2026-11-30 16:04:53",
-      "topics": [
-        "cache",
-        "caching",
-        "database",
-        "distributed-systems",
-        "in-memory",
-        "in-memory-database",
-        "json",
-        "key-value",
-        "key-value-store",
-        "message-broker",
-        "message-queue",
-        "no-sql",
-        "nosql",
-        "open-source",
-        "real-time",
-        "realtime",
-        "redis",
-        "time-series",
-        "vector-databases",
-        "vector-search"
-      ],
-      "score": 91.75,
-      "rating": 5.0,
-      "summary": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
-      "why": [
-        "star 数很高，已经有明显社区关注",
-        "最近一周仍有更新",
-        "主题覆盖 cache, caching, database, distributed-systems, in-memory"
-      ]
-    },
-    {
       "name": "nestjs/nest",
       "url": "https://github.com/nestjs/nest",
       "category": "AI / Agent",
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "language": "TypeScript",
-      "stars": 77182,
-      "forks": 8653,
-      "open_issues": 56,
+      "stars": 77230,
+      "forks": 8654,
+      "open_issues": 45,
       "created_at": "2017-02-05 04:12:52",
-      "pushed_at": "2026-11-30 15:33:16",
+      "pushed_at": "2026-12-01 15:46:59",
       "topics": [
         "framework",
         "hacktoberfest",
@@ -987,7 +956,7 @@
         "typescript-framework",
         "websockets"
       ],
-      "score": 117.15,
+      "score": 117.21,
       "rating": 5.0,
       "summary": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "why": [
@@ -1002,11 +971,11 @@
       "category": "AI / Agent",
       "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
       "language": "Shell",
-      "stars": 76667,
-      "forks": 2768,
-      "open_issues": 25,
+      "stars": 76809,
+      "forks": 2777,
+      "open_issues": 2,
       "created_at": "2025-09-23 14:38:40",
-      "pushed_at": "2026-11-29 20:50:36",
+      "pushed_at": "2026-12-02 00:23:19",
       "topics": [
         "analyzer",
         "appcleaner",
@@ -1029,7 +998,7 @@
         "uninstall",
         "windows"
       ],
-      "score": 308.43,
+      "score": 308.64,
       "rating": 5.0,
       "summary": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
       "why": [
@@ -1044,11 +1013,11 @@
       "category": "AI / Agent",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 75430,
-      "forks": 59125,
-      "open_issues": 43,
+      "stars": 75599,
+      "forks": 59264,
+      "open_issues": 35,
       "created_at": "2026-01-10 14:43:20",
-      "pushed_at": "2026-11-29 23:09:22",
+      "pushed_at": "2026-12-02 00:37:52",
       "topics": [
         "a-stock",
         "ai-agent",
@@ -1058,7 +1027,7 @@
         "quantitative-finance",
         "quantitative-trading"
       ],
-      "score": 349.84,
+      "score": 350.08,
       "rating": 5.0,
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "why": [
@@ -1073,9 +1042,9 @@
       "category": "AI / Agent",
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "language": "Python",
-      "stars": 73744,
-      "forks": 12086,
-      "open_issues": 29,
+      "stars": 73880,
+      "forks": 12130,
+      "open_issues": 27,
       "created_at": "2025-05-03 10:43:56",
       "pushed_at": "2026-11-29 09:44:55",
       "topics": [
@@ -1100,7 +1069,7 @@
         "system-prompt",
         "system-prompts"
       ],
-      "score": 259.86,
+      "score": 260.05,
       "rating": 5.0,
       "summary": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "why": [
@@ -1115,11 +1084,11 @@
       "category": "Developer Tools",
       "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
       "language": "TypeScript",
-      "stars": 73594,
+      "stars": 73618,
       "forks": 9971,
-      "open_issues": 580,
+      "open_issues": 583,
       "created_at": "2015-09-30 23:34:48",
-      "pushed_at": "2026-11-30 17:40:26",
+      "pushed_at": "2026-12-02 01:17:05",
       "topics": [
         "api",
         "cms",
@@ -1141,7 +1110,7 @@
         "strapi",
         "typescript"
       ],
-      "score": 106.22,
+      "score": 106.23,
       "rating": 5.0,
       "summary": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
       "why": [
@@ -1156,18 +1125,18 @@
       "category": "AI / Agent",
       "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "language": "Go",
-      "stars": 72338,
-      "forks": 19393,
-      "open_issues": 3971,
+      "stars": 72340,
+      "forks": 19394,
+      "open_issues": 3975,
       "created_at": "2013-01-19 02:10:57",
-      "pushed_at": "2026-11-30 16:56:22",
+      "pushed_at": "2026-12-01 19:42:46",
       "topics": [
         "containers",
         "docker",
         "go",
         "golang"
       ],
-      "score": 95.5,
+      "score": 95.49,
       "rating": 5.0,
       "summary": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "why": [
@@ -1182,16 +1151,16 @@
       "category": "AI / Agent",
       "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com.",
       "language": "Python",
-      "stars": 71615,
-      "forks": 24370,
-      "open_issues": 897,
+      "stars": 71667,
+      "forks": 24369,
+      "open_issues": 894,
       "created_at": "2012-03-06 22:58:02",
-      "pushed_at": "2026-11-24 06:23:32",
+      "pushed_at": "2026-12-02 00:14:36",
       "topics": [
         "ansible",
         "python"
       ],
-      "score": 92.07,
+      "score": 92.41,
       "rating": 5.0,
       "summary": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com.",
       "why": [
@@ -1201,14 +1170,43 @@
       ]
     },
     {
+      "name": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "category": "Infrastructure",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "stars": 68079,
+      "forks": 11077,
+      "open_issues": 1171,
+      "created_at": "2012-11-24 19:14:12",
+      "pushed_at": "2026-12-02 00:10:52",
+      "topics": [
+        "alerting",
+        "graphing",
+        "hacktoberfest",
+        "metrics",
+        "monitoring",
+        "prometheus",
+        "time-series"
+      ],
+      "score": 90.09,
+      "rating": 5.0,
+      "summary": "The Prometheus monitoring system and time series database.",
+      "why": [
+        "star 数很高，已经有明显社区关注",
+        "最近一周仍有更新",
+        "主题覆盖 alerting, graphing, hacktoberfest, metrics, monitoring"
+      ]
+    },
+    {
       "name": "concord-net/FlClash",
       "url": "https://github.com/concord-net/FlClash",
       "category": "Developer Tools",
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "language": "Dart",
-      "stars": 66546,
-      "forks": 4435,
-      "open_issues": 230,
+      "stars": 66834,
+      "forks": 4455,
+      "open_issues": 234,
       "created_at": "2023-08-15 15:47:22",
       "pushed_at": "2026-11-26 15:58:26",
       "topics": [
@@ -1222,7 +1220,7 @@
         "vless",
         "vpn"
       ],
-      "score": 166.99,
+      "score": 167.54,
       "rating": 5.0,
       "summary": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "why": [
@@ -1263,35 +1261,6 @@
       "why": [
         "star 数很高，已经有明显社区关注",
         "主题覆盖 angular, concepts, es6, es6-javascript, hacktoberfest"
-      ]
-    },
-    {
-      "name": "prometheus/prometheus",
-      "url": "https://github.com/prometheus/prometheus",
-      "category": "Infrastructure",
-      "description": "The Prometheus monitoring system and time series database.",
-      "language": "Go",
-      "stars": 66488,
-      "forks": 10908,
-      "open_issues": 997,
-      "created_at": "2012-11-24 19:14:12",
-      "pushed_at": "2026-10-12 04:22:28",
-      "topics": [
-        "alerting",
-        "graphing",
-        "hacktoberfest",
-        "metrics",
-        "monitoring",
-        "prometheus",
-        "time-series"
-      ],
-      "score": 88.67,
-      "rating": 5.0,
-      "summary": "The Prometheus monitoring system and time series database.",
-      "why": [
-        "star 数很高，已经有明显社区关注",
-        "最近一周仍有更新",
-        "主题覆盖 alerting, graphing, hacktoberfest, metrics, monitoring"
       ]
     },
     {
@@ -1511,11 +1480,11 @@
       "category": "AI / Agent",
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
       "language": "Python",
-      "stars": 59081,
-      "forks": 5034,
-      "open_issues": 1359,
+      "stars": 59162,
+      "forks": 5040,
+      "open_issues": 1390,
       "created_at": "2025-04-20 04:55:59",
-      "pushed_at": "2026-11-30 17:09:42",
+      "pushed_at": "2026-12-01 23:07:50",
       "topics": [
         "agent-skills",
         "agentic-code",
@@ -1537,7 +1506,7 @@
         "coding-assistants",
         "llm"
       ],
-      "score": 208.36,
+      "score": 208.47,
       "rating": 5.0,
       "summary": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
       "why": [
@@ -1552,18 +1521,18 @@
       "category": "AI / Agent",
       "description": "A markup-based typesetting system that is powerful and easy to learn.",
       "language": "Rust",
-      "stars": 57542,
-      "forks": 1812,
-      "open_issues": 1358,
+      "stars": 57601,
+      "forks": 1813,
+      "open_issues": 1360,
       "created_at": "2019-09-25 05:41:56",
-      "pushed_at": "2026-11-30 11:27:07",
+      "pushed_at": "2026-12-01 23:23:42",
       "topics": [
         "compiler",
         "markup",
         "typesetting",
         "typst"
       ],
-      "score": 103.16,
+      "score": 103.24,
       "rating": 5.0,
       "summary": "A markup-based typesetting system that is powerful and easy to learn.",
       "why": [
@@ -1578,11 +1547,11 @@
       "category": "Frontend",
       "description": "React-based framework with performance, scalability, and security built in.",
       "language": "JavaScript",
-      "stars": 55920,
+      "stars": 55919,
       "forks": 10060,
-      "open_issues": 462,
+      "open_issues": 461,
       "created_at": "2015-05-22 06:43:05",
-      "pushed_at": "2026-11-26 06:20:05",
+      "pushed_at": "2026-12-01 01:53:16",
       "topics": [
         "blog",
         "compiler",
@@ -1592,7 +1561,7 @@
         "static-site-generator",
         "web-app"
       ],
-      "score": 82.54,
+      "score": 82.73,
       "rating": 5.0,
       "summary": "React-based framework with performance, scalability, and security built in.",
       "why": [
@@ -1607,9 +1576,9 @@
       "category": "Developer Tools",
       "description": "Presentation Slides for Developers",
       "language": "TypeScript",
-      "stars": 49679,
-      "forks": 2298,
-      "open_issues": 192,
+      "stars": 49702,
+      "forks": 2303,
+      "open_issues": 199,
       "created_at": "2021-04-24 09:25:23",
       "pushed_at": "2026-11-29 17:41:30",
       "topics": [
@@ -1620,7 +1589,7 @@
         "vue",
         "vueuse"
       ],
-      "score": 101.06,
+      "score": 101.03,
       "rating": 5.0,
       "summary": "Presentation Slides for Developers",
       "why": [
@@ -1635,9 +1604,9 @@
       "category": "AI / Agent",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
-      "stars": 49355,
-      "forks": 4147,
-      "open_issues": 573,
+      "stars": 49440,
+      "forks": 4155,
+      "open_issues": 584,
       "created_at": "2026-02-25 06:01:00",
       "pushed_at": "2026-11-29 13:14:35",
       "topics": [
@@ -1662,7 +1631,7 @@
         "tree-sitter",
         "windsurf"
       ],
-      "score": 250.17,
+      "score": 250.1,
       "rating": 5.0,
       "summary": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "why": [
@@ -1703,9 +1672,9 @@
       "category": "Developer Tools",
       "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
       "language": "Python",
-      "stars": 47263,
-      "forks": 5031,
-      "open_issues": 574,
+      "stars": 47284,
+      "forks": 5034,
+      "open_issues": 579,
       "created_at": "2010-02-16 12:10:13",
       "pushed_at": "2026-11-23 19:00:13",
       "topics": [
@@ -1721,12 +1690,11 @@
         "tls",
         "websocket"
       ],
-      "score": 61.42,
+      "score": 61.33,
       "rating": 5.0,
       "summary": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
       "why": [
         "star 数很高，已经有明显社区关注",
-        "最近一周仍有更新",
         "主题覆盖 debugging, http, http2, man-in-the-middle, mitmproxy"
       ]
     },
