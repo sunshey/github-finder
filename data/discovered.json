@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 16:16:17",
+  "generated_at": "2026-12-30 15:51:53",
   "request_budget": {
     "used": 5,
     "max": 24,
@@ -26,11 +26,11 @@
       "category": "AI / Agent",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 514679,
-      "forks": 121904,
-      "open_issues": 1095,
+      "stars": 516195,
+      "forks": 122105,
+      "open_issues": 1083,
       "created_at": "2026-04-14 08:51:32",
-      "pushed_at": "2026-12-29 16:14:54",
+      "pushed_at": "2026-12-30 15:50:44",
       "topics": [
         "agent-skills",
         "ai",
@@ -53,7 +53,7 @@
         "touhou",
         "typescript"
       ],
-      "score": 2574.93,
+      "score": 2577.53,
       "rating": 5.0,
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "why": [
@@ -68,11 +68,11 @@
       "category": "AI / Agent",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 397006,
-      "forks": 83301,
-      "open_issues": 10264,
+      "stars": 397071,
+      "forks": 83311,
+      "open_issues": 10110,
       "created_at": "2025-11-24 18:16:47",
-      "pushed_at": "2026-12-29 16:16:03",
+      "pushed_at": "2026-12-30 15:50:54",
       "topics": [
         "ai",
         "assistant",
@@ -82,7 +82,7 @@
         "own-your-data",
         "personal"
       ],
-      "score": 1606.13,
+      "score": 1604.4,
       "rating": 5.0,
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "why": [
@@ -97,9 +97,9 @@
       "category": "Frontend",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
-      "stars": 374748,
-      "forks": 45570,
-      "open_issues": 30,
+      "stars": 374794,
+      "forks": 45558,
+      "open_issues": 33,
       "created_at": "2017-03-15 21:45:52",
       "pushed_at": "2026-12-28 23:37:26",
       "topics": [
@@ -122,7 +122,7 @@
         "software-architect-roadmap",
         "vue-roadmap"
       ],
-      "score": 517.32,
+      "score": 517.26,
       "rating": 5.0,
       "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "why": [
@@ -171,13 +171,13 @@
       "category": "AI / Agent",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 359817,
-      "forks": 30465,
-      "open_issues": 227,
+      "stars": 361368,
+      "forks": 30576,
+      "open_issues": 231,
       "created_at": "2026-02-03 19:15:53",
       "pushed_at": "2026-12-29 00:13:44",
       "topics": [],
-      "score": 1605.16,
+      "score": 1609.53,
       "rating": 5.0,
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
       "why": [
@@ -191,8 +191,8 @@
       "category": "AI / Agent",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 345244,
-      "forks": 30597,
+      "stars": 345708,
+      "forks": 30639,
       "open_issues": 252,
       "created_at": "2025-10-10 03:45:18",
       "pushed_at": "2026-12-26 05:18:50",
@@ -206,7 +206,7 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "score": 1324.86,
+      "score": 1325.1,
       "rating": 5.0,
       "summary": "An agentic skills framework & software development methodology that works.",
       "why": [
@@ -221,11 +221,11 @@
       "category": "AI / Agent",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 331286,
-      "forks": 48211,
-      "open_issues": 310,
+      "stars": 331880,
+      "forks": 48282,
+      "open_issues": 330,
       "created_at": "2026-01-18 08:51:51",
-      "pushed_at": "2026-12-29 08:17:44",
+      "pushed_at": "2026-12-30 15:49:37",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -236,7 +236,7 @@
         "mcp",
         "productivity"
       ],
-      "score": 1442.68,
+      "score": 1443.18,
       "rating": 5.0,
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "why": [
@@ -251,18 +251,18 @@
       "category": "AI / Agent",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
-      "stars": 301947,
-      "forks": 38066,
+      "stars": 302618,
+      "forks": 38153,
       "open_issues": 0,
       "created_at": "2026-08-13 19:56:32",
-      "pushed_at": "2026-12-27 00:13:33",
+      "pushed_at": "2026-12-29 21:05:22",
       "topics": [
         "ai-agents",
         "cordis",
         "dsh",
         "dsh-plugin"
       ],
-      "score": 2079.33,
+      "score": 2076.51,
       "rating": 5.0,
       "summary": "DeepSeek Harness: Everything is a Plugin.",
       "why": [
@@ -277,9 +277,9 @@
       "category": "AI / Agent",
       "description": "Curated list of project-based tutorials",
       "language": "Python",
-      "stars": 292570,
-      "forks": 37000,
-      "open_issues": 234,
+      "stars": 292631,
+      "forks": 36995,
+      "open_issues": 233,
       "created_at": "2017-04-12 13:07:46",
       "pushed_at": "2026-12-28 14:39:08",
       "topics": [
@@ -292,7 +292,7 @@
         "tutorial",
         "webdevelopment"
       ],
-      "score": 408.52,
+      "score": 408.5,
       "rating": 5.0,
       "summary": "Curated list of project-based tutorials",
       "why": [
@@ -307,11 +307,11 @@
       "category": "AI / Agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 277075,
-      "forks": 63740,
-      "open_issues": 58394,
+      "stars": 277745,
+      "forks": 63868,
+      "open_issues": 58184,
       "created_at": "2025-07-23 06:22:28",
-      "pushed_at": "2026-12-29 16:14:25",
+      "pushed_at": "2026-12-30 15:49:45",
       "topics": [
         "ai",
         "ai-agent",
@@ -327,7 +327,7 @@
         "nous-research",
         "openai"
       ],
-      "score": 983.87,
+      "score": 985.29,
       "rating": 5.0,
       "summary": "The agent that grows with you",
       "why": [
@@ -342,9 +342,9 @@
       "category": "Frontend",
       "description": "The library for web and native user interfaces.",
       "language": "JavaScript",
-      "stars": 251686,
-      "forks": 51935,
-      "open_issues": 1812,
+      "stars": 251713,
+      "forks": 51938,
+      "open_issues": 1834,
       "created_at": "2013-05-25 00:15:54",
       "pushed_at": "2026-12-29 02:18:12",
       "topics": [
@@ -355,7 +355,7 @@
         "react",
         "ui"
       ],
-      "score": 301.32,
+      "score": 301.27,
       "rating": 5.0,
       "summary": "The library for web and native user interfaces.",
       "why": [
@@ -370,13 +370,13 @@
       "category": "AI / Agent",
       "description": "The open source coding agent.",
       "language": "Rust",
-      "stars": 237373,
-      "forks": 32908,
-      "open_issues": 3760,
+      "stars": 237757,
+      "forks": 32978,
+      "open_issues": 3853,
       "created_at": "2025-05-01 04:08:00",
-      "pushed_at": "2026-12-29 15:58:43",
+      "pushed_at": "2026-12-30 15:35:54",
       "topics": [],
-      "score": 786.17,
+      "score": 786.78,
       "rating": 5.0,
       "summary": "The open source coding agent.",
       "why": [
@@ -390,11 +390,11 @@
       "category": "AI / Agent",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 225182,
-      "forks": 11750,
-      "open_issues": 1243,
+      "stars": 225661,
+      "forks": 11780,
+      "open_issues": 1272,
       "created_at": "2024-04-16 05:02:29",
-      "pushed_at": "2026-12-29 15:44:21",
+      "pushed_at": "2026-12-30 10:00:55",
       "topics": [
         "ai",
         "ai-agents",
@@ -416,7 +416,7 @@
         "web-search",
         "webscraping"
       ],
-      "score": 588.46,
+      "score": 589.39,
       "rating": 5.0,
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "why": [
@@ -431,11 +431,11 @@
       "category": "AI / Agent",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "stars": 215901,
-      "forks": 62038,
-      "open_issues": 1245,
+      "stars": 216012,
+      "forks": 62046,
+      "open_issues": 1230,
       "created_at": "2019-06-22 17:24:21",
-      "pushed_at": "2026-12-29 16:06:38",
+      "pushed_at": "2026-12-30 15:49:53",
       "topics": [
         "ai",
         "apis",
@@ -458,7 +458,7 @@
         "workflow",
         "workflow-automation"
       ],
-      "score": 345.12,
+      "score": 345.23,
       "rating": 5.0,
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "why": [
@@ -473,11 +473,11 @@
       "category": "Frontend",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "Rust",
-      "stars": 168533,
-      "forks": 12018,
-      "open_issues": 644,
+      "stars": 168919,
+      "forks": 12041,
+      "open_issues": 652,
       "created_at": "2023-11-22 02:24:03",
-      "pushed_at": "2026-12-29 12:20:36",
+      "pushed_at": "2026-12-30 15:47:30",
       "topics": [
         "clash",
         "clash-meta",
@@ -488,7 +488,7 @@
         "tauri-app",
         "windows"
       ],
-      "score": 415.36,
+      "score": 416.1,
       "rating": 5.0,
       "summary": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "why": [
@@ -503,8 +503,8 @@
       "category": "Frontend",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "Unknown",
-      "stars": 148229,
-      "forks": 15732,
+      "stars": 149028,
+      "forks": 15777,
       "open_issues": 312,
       "created_at": "2026-04-01 00:37:01",
       "pushed_at": "2026-12-21 23:13:32",
@@ -519,12 +519,11 @@
         "vibe-design",
         "vibecoding"
       ],
-      "score": 733.44,
+      "score": 735.95,
       "rating": 5.0,
       "summary": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "why": [
         "star 数很高，已经有明显社区关注",
-        "最近一周仍有更新",
         "主题覆盖 awesome-list, design-md, design-system, design-tokens, figma"
       ]
     },
@@ -575,11 +574,11 @@
       "category": "Frontend",
       "description": "A framework for building native applications using React",
       "language": "C++",
-      "stars": 127263,
-      "forks": 25541,
-      "open_issues": 1820,
+      "stars": 127261,
+      "forks": 25537,
+      "open_issues": 1831,
       "created_at": "2015-01-10 02:10:16",
-      "pushed_at": "2026-12-29 16:15:07",
+      "pushed_at": "2026-12-30 11:01:25",
       "topics": [
         "android",
         "app-framework",
@@ -590,7 +589,7 @@
         "react",
         "react-native"
       ],
-      "score": 168.77,
+      "score": 168.75,
       "rating": 5.0,
       "summary": "A framework for building native applications using React",
       "why": [
@@ -605,11 +604,11 @@
       "category": "Developer Tools",
       "description": "Promise based HTTP client for the browser and node.js",
       "language": "JavaScript",
-      "stars": 109634,
-      "forks": 12167,
-      "open_issues": 188,
+      "stars": 109629,
+      "forks": 12165,
+      "open_issues": 189,
       "created_at": "2014-08-19 06:30:27",
-      "pushed_at": "2026-12-29 14:17:58",
+      "pushed_at": "2026-12-29 18:12:39",
       "topics": [
         "hacktoberfest",
         "http-client",
@@ -617,7 +616,7 @@
         "nodejs",
         "promise"
       ],
-      "score": 144.97,
+      "score": 144.95,
       "rating": 5.0,
       "summary": "Promise based HTTP client for the browser and node.js",
       "why": [
@@ -632,9 +631,9 @@
       "category": "Developer Tools",
       "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
       "language": "JavaScript",
-      "stars": 97377,
-      "forks": 16291,
-      "open_issues": 46,
+      "stars": 97374,
+      "forks": 16289,
+      "open_issues": 47,
       "created_at": "2020-11-10 10:44:00",
       "pushed_at": "2026-12-23 19:09:53",
       "topics": [
@@ -647,7 +646,7 @@
         "microsoft-for-beginners",
         "tutorials"
       ],
-      "score": 178.77,
+      "score": 178.68,
       "rating": 5.0,
       "summary": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
       "why": [
@@ -662,11 +661,11 @@
       "category": "AI / Agent",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
-      "stars": 96332,
-      "forks": 11815,
-      "open_issues": 1239,
+      "stars": 96873,
+      "forks": 11879,
+      "open_issues": 960,
       "created_at": "2023-12-12 14:13:13",
-      "pushed_at": "2026-12-29 16:15:41",
+      "pushed_at": "2026-12-30 15:50:08",
       "topics": [
         "agent-harness",
         "agent-native-database",
@@ -685,7 +684,7 @@
         "retrieval-harness",
         "search-harness"
       ],
-      "score": 245.31,
+      "score": 246.51,
       "rating": 5.0,
       "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "why": [
@@ -700,8 +699,8 @@
       "category": "AI / Agent",
       "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
       "language": "Unknown",
-      "stars": 91943,
-      "forks": 10236,
+      "stars": 92051,
+      "forks": 10244,
       "open_issues": 71,
       "created_at": "2023-09-19 04:52:03",
       "pushed_at": "2026-12-27 07:50:16",
@@ -717,7 +716,7 @@
         "system-design",
         "system-design-interview"
       ],
-      "score": 226.73,
+      "score": 226.84,
       "rating": 5.0,
       "summary": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
       "why": [
@@ -732,9 +731,9 @@
       "category": "AI / Agent",
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
       "language": "Python",
-      "stars": 91744,
-      "forks": 12571,
-      "open_issues": 460,
+      "stars": 91954,
+      "forks": 12590,
+      "open_issues": 472,
       "created_at": "2026-03-29 23:23:22",
       "pushed_at": "2026-12-29 03:48:41",
       "topics": [
@@ -758,7 +757,7 @@
         "video-generation",
         "video-production"
       ],
-      "score": 457.69,
+      "score": 457.84,
       "rating": 5.0,
       "summary": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
       "why": [
@@ -773,11 +772,11 @@
       "category": "AI / Agent",
       "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
       "language": "Python",
-      "stars": 87563,
-      "forks": 6719,
+      "stars": 87724,
+      "forks": 6732,
       "open_issues": 2,
       "created_at": "2025-12-10 14:54:33",
-      "pushed_at": "2026-12-29 12:03:01",
+      "pushed_at": "2026-12-30 15:08:24",
       "topics": [
         "ai-agent",
         "aippt",
@@ -790,7 +789,7 @@
         "slide",
         "slides"
       ],
-      "score": 371.54,
+      "score": 371.73,
       "rating": 5.0,
       "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
       "why": [
@@ -805,11 +804,11 @@
       "category": "AI / Agent",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "language": "TypeScript",
-      "stars": 85580,
-      "forks": 10061,
-      "open_issues": 723,
+      "stars": 85658,
+      "forks": 10068,
+      "open_issues": 701,
       "created_at": "2025-06-03 05:24:20",
-      "pushed_at": "2026-12-29 15:28:46",
+      "pushed_at": "2026-12-30 15:39:31",
       "topics": [
         "agent-memory",
         "agent-orchestration",
@@ -832,7 +831,7 @@
         "typescript",
         "vector-search"
       ],
-      "score": 299.92,
+      "score": 299.93,
       "rating": 5.0,
       "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "why": [
@@ -847,11 +846,11 @@
       "category": "Productivity",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
       "language": "TypeScript",
-      "stars": 83432,
+      "stars": 83459,
       "forks": 6043,
       "open_issues": 666,
       "created_at": "2022-08-01 02:45:21",
-      "pushed_at": "2026-12-29 12:56:41",
+      "pushed_at": "2026-12-30 07:12:03",
       "topics": [
         "app",
         "crdt",
@@ -872,7 +871,7 @@
         "wiki",
         "workspace"
       ],
-      "score": 180.27,
+      "score": 180.28,
       "rating": 5.0,
       "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
       "why": [
@@ -887,13 +886,13 @@
       "category": "AI / Agent",
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
-      "stars": 82634,
-      "forks": 12755,
-      "open_issues": 582,
+      "stars": 82820,
+      "forks": 12794,
+      "open_issues": 585,
       "created_at": "2026-01-29 03:02:30",
-      "pushed_at": "2026-12-29 03:36:18",
+      "pushed_at": "2026-12-30 03:34:10",
       "topics": [],
-      "score": 375.92,
+      "score": 376.2,
       "rating": 5.0,
       "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "why": [
@@ -907,8 +906,8 @@
       "category": "Infrastructure",
       "description": "😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers | 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识",
       "language": "Java",
-      "stars": 79194,
-      "forks": 19024,
+      "stars": 79189,
+      "forks": 19021,
       "open_issues": 0,
       "created_at": "2018-10-06 19:38:30",
       "pushed_at": "2026-12-28 10:44:54",
@@ -934,7 +933,7 @@
         "springcloud-config",
         "zookeeper"
       ],
-      "score": 129.82,
+      "score": 129.74,
       "rating": 5.0,
       "summary": "😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers | 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识",
       "why": [
@@ -949,9 +948,9 @@
       "category": "AI / Agent",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 78931,
-      "forks": 60467,
-      "open_issues": 58,
+      "stars": 78965,
+      "forks": 60477,
+      "open_issues": 60,
       "created_at": "2026-01-10 14:43:20",
       "pushed_at": "2026-12-29 00:23:13",
       "topics": [
@@ -971,7 +970,7 @@
         "taiwan-stock",
         "us-stock"
       ],
-      "score": 350.73,
+      "score": 350.35,
       "rating": 5.0,
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "why": [
@@ -986,11 +985,11 @@
       "category": "Infrastructure",
       "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
       "language": "C",
-      "stars": 78182,
-      "forks": 25001,
-      "open_issues": 3249,
+      "stars": 78194,
+      "forks": 25002,
+      "open_issues": 3247,
       "created_at": "2009-03-22 06:32:25",
-      "pushed_at": "2026-12-28 21:39:26",
+      "pushed_at": "2026-12-29 16:51:48",
       "topics": [
         "cache",
         "caching",
@@ -1069,11 +1068,11 @@
       "category": "AI / Agent",
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "language": "TypeScript",
-      "stars": 77526,
-      "forks": 8621,
-      "open_issues": 94,
+      "stars": 77520,
+      "forks": 8623,
+      "open_issues": 71,
       "created_at": "2017-02-05 04:12:52",
-      "pushed_at": "2026-12-29 13:34:46",
+      "pushed_at": "2026-12-30 11:04:13",
       "topics": [
         "framework",
         "hacktoberfest",
@@ -1089,7 +1088,7 @@
         "typescript-framework",
         "websockets"
       ],
-      "score": 117.2,
+      "score": 117.18,
       "rating": 5.0,
       "summary": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "why": [
@@ -1146,8 +1145,8 @@
       "category": "AI / Agent",
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "language": "JavaScript",
-      "stars": 75540,
-      "forks": 12244,
+      "stars": 75635,
+      "forks": 12252,
       "open_issues": 27,
       "created_at": "2025-05-03 10:43:56",
       "pushed_at": "2026-12-27 15:16:09",
@@ -1173,7 +1172,7 @@
         "system-prompt",
         "system-prompts"
       ],
-      "score": 259.71,
+      "score": 259.77,
       "rating": 5.0,
       "summary": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "why": [
@@ -1188,9 +1187,9 @@
       "category": "Developer Tools",
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "language": "Dart",
-      "stars": 74126,
-      "forks": 4938,
-      "open_issues": 221,
+      "stars": 74504,
+      "forks": 4956,
+      "open_issues": 234,
       "created_at": "2023-08-15 15:47:22",
       "pushed_at": "2026-12-23 15:27:31",
       "topics": [
@@ -1204,7 +1203,7 @@
         "vless",
         "vpn"
       ],
-      "score": 182.47,
+      "score": 183.22,
       "rating": 5.0,
       "summary": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "why": [
@@ -1219,11 +1218,11 @@
       "category": "Developer Tools",
       "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
       "language": "TypeScript",
-      "stars": 73669,
-      "forks": 9982,
-      "open_issues": 525,
+      "stars": 73664,
+      "forks": 9978,
+      "open_issues": 529,
       "created_at": "2015-09-30 23:34:48",
-      "pushed_at": "2026-12-29 02:55:08",
+      "pushed_at": "2026-12-30 12:17:31",
       "topics": [
         "api",
         "cms",
@@ -1245,7 +1244,7 @@
         "strapi",
         "typescript"
       ],
-      "score": 105.99,
+      "score": 105.97,
       "rating": 5.0,
       "summary": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
       "why": [
@@ -1260,9 +1259,9 @@
       "category": "AI / Agent",
       "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "language": "Go",
-      "stars": 72542,
-      "forks": 19193,
-      "open_issues": 4047,
+      "stars": 72555,
+      "forks": 19189,
+      "open_issues": 4053,
       "created_at": "2013-01-19 02:10:57",
       "pushed_at": "2026-12-28 17:45:09",
       "topics": [
@@ -1271,7 +1270,7 @@
         "go",
         "golang"
       ],
-      "score": 95.49,
+      "score": 95.45,
       "rating": 5.0,
       "summary": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "why": [
@@ -1526,11 +1525,11 @@
       "category": "AI / Agent",
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
       "language": "Python",
-      "stars": 61002,
-      "forks": 5151,
-      "open_issues": 873,
+      "stars": 61071,
+      "forks": 5154,
+      "open_issues": 902,
       "created_at": "2025-04-20 04:55:59",
-      "pushed_at": "2026-12-29 14:10:16",
+      "pushed_at": "2026-12-30 14:09:59",
       "topics": [
         "agent-skills",
         "agentic-code",
@@ -1552,7 +1551,7 @@
         "coding-assistants",
         "llm"
       ],
-      "score": 209.96,
+      "score": 210.03,
       "rating": 5.0,
       "summary": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
       "why": [
@@ -1605,18 +1604,18 @@
       "category": "AI / Agent",
       "description": "A markup-based typesetting system that is powerful and easy to learn.",
       "language": "Rust",
-      "stars": 58146,
-      "forks": 1868,
-      "open_issues": 1377,
+      "stars": 58167,
+      "forks": 1869,
+      "open_issues": 1380,
       "created_at": "2019-09-25 05:41:56",
-      "pushed_at": "2026-12-27 06:37:55",
+      "pushed_at": "2026-12-30 13:59:44",
       "topics": [
         "compiler",
         "markup",
         "typesetting",
         "typst"
       ],
-      "score": 103.52,
+      "score": 103.64,
       "rating": 5.0,
       "summary": "A markup-based typesetting system that is powerful and easy to learn.",
       "why": [
@@ -1631,11 +1630,11 @@
       "category": "Frontend",
       "description": "React-based framework with performance, scalability, and security built in.",
       "language": "JavaScript",
-      "stars": 55890,
+      "stars": 55888,
       "forks": 10043,
-      "open_issues": 460,
+      "open_issues": 464,
       "created_at": "2015-05-22 06:43:05",
-      "pushed_at": "2026-12-29 12:06:52",
+      "pushed_at": "2026-12-30 15:45:21",
       "topics": [
         "blog",
         "compiler",
@@ -1645,7 +1644,7 @@
         "static-site-generator",
         "web-app"
       ],
-      "score": 82.46,
+      "score": 82.45,
       "rating": 5.0,
       "summary": "React-based framework with performance, scalability, and security built in.",
       "why": [
@@ -1660,9 +1659,9 @@
       "category": "AI / Agent",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
-      "stars": 50448,
-      "forks": 4202,
-      "open_issues": 610,
+      "stars": 50479,
+      "forks": 4209,
+      "open_issues": 634,
       "created_at": "2026-02-25 06:01:00",
       "pushed_at": "2026-12-27 22:14:26",
       "topics": [
@@ -1687,7 +1686,7 @@
         "tree-sitter",
         "windsurf"
       ],
-      "score": 243.72,
+      "score": 243.44,
       "rating": 5.0,
       "summary": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "why": [
@@ -1702,11 +1701,11 @@
       "category": "Developer Tools",
       "description": "Presentation Slides for Developers",
       "language": "TypeScript",
-      "stars": 49982,
-      "forks": 2365,
-      "open_issues": 68,
+      "stars": 49996,
+      "forks": 2370,
+      "open_issues": 71,
       "created_at": "2021-04-24 09:25:23",
-      "pushed_at": "2026-12-29 16:13:34",
+      "pushed_at": "2026-12-29 17:28:53",
       "topics": [
         "markdown",
         "presentation",
